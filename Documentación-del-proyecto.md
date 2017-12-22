@@ -7,3 +7,5 @@ Modelo de calidad -> [Click aquí para descargar](https://drive.google.com/open?
 Plan de gestión de la configuración -> [Click aquí para descargar](https://drive.google.com/open?id=1C6wtWX_MPwEy4sW01U2DsM-pfV6GUw5o)
 
 Evaluación de la calidad -> [Click aquí para descargar](https://drive.google.com/open?id=1nq1Nid6UFzDF5s4B23EuyOUXGRU_vCAh)
+
+Gestión de Mantenimiento ->[Click aquí para descargar] (https://drive.google.com/open?id=1bDn-S_9jjkSaNxPkolgIP4ATm85Zn7Ye)

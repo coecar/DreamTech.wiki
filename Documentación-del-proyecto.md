@@ -8,4 +8,6 @@ Plan de gestión de la configuración -> [Click aquí para descargar](https://dr
 
 Evaluación de la calidad -> [Click aquí para descargar](https://drive.google.com/open?id=1nq1Nid6UFzDF5s4B23EuyOUXGRU_vCAh)
 
+Gestión de prueba -> [Click aqui para descargar](https://drive.google.com/open?id=1Nfyx_IdOuvRAziXSL4GNJdMA0a-ZGx5o)
+
 Gestión de Mantenimiento ->[Click aquí para descargar] (https://drive.google.com/open?id=1bDn-S_9jjkSaNxPkolgIP4ATm85Zn7Ye)
